@@ -17,15 +17,15 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="About"
             title="I like building the parts of software that make products dependable."
-            description="My work tends to sit between backend systems, data-heavy workflows, and interfaces that make technical complexity easier to use."
+            description="UC Berkeley · Applied Mathematics and Computer Science · Class of 2028"
           />
         </div>
         <div className="space-y-6 text-base leading-8 text-zinc-600 dark:text-zinc-300">
           <p>
-            I am Chris, a developer focused on full-stack engineering with a backend and data systems tilt. I enjoy projects where the product depends on good architecture: clear APIs, thoughtful data modeling, reliable deployment, and interfaces that help people move faster.
+            At Berkeley PATH, I worked on a deceptively simple question. How many truck parking spaces are available right now? A camera can move or stop reporting, so I built a viewer that let us spot those problems before evaluating forecasts.
           </p>
           <p>
-            I have worked on graph-backed prompt tooling, internal workflow software, ML/data analysis over large records, reinforcement learning agents, research automation, and deployed web applications for real communities.
+            I ran into a similar problem while studying public policy data at Berkeley. A gap in the World Bank series looked like a backend issue. I checked the source and found a publication gap that explained the missing 2001 values.
           </p>
           <p>
             Teaching and tutoring are also part of how I think. Explaining a concept forces me to make the structure visible, and that carries into how I write documentation, design APIs, and communicate project tradeoffs.

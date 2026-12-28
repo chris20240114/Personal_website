@@ -48,10 +48,10 @@ export default function HomePage() {
                   <span className="text-teal-700 dark:text-teal-300">$</span> inspect --portfolio
                 </p>
                 <div className="mt-4 space-y-2">
-                  <p>backend: FastAPI / GraphQL / Postgres / Neo4j</p>
-                  <p>ai: PitchCoach / LLM feedback / multimodal signals</p>
-                  <p>data: 200k+ records / fairness analysis</p>
-                  <p>ship: Django marketplace / internal tools</p>
+                  <p>backend: Go / FastAPI / PostgreSQL</p>
+                  <p>ai: Qwen2.5 / LoRA / evaluation</p>
+                  <p>data: 13.6M+ camera observations</p>
+                  <p>cloud: AWS Lambda / EventBridge / S3</p>
                 </div>
               </div>
               <div className="mt-5 grid grid-cols-3 gap-3">
@@ -80,7 +80,7 @@ export default function HomePage() {
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <SectionHeading
               eyebrow="Selected work"
-              title="Projects with real engineering weight"
+              title="Selected projects"
               description="Backend architecture, internal tooling, machine learning, research automation, and frontend work that shipped to real users."
             />
             <ButtonLink href="/projects">View all projects</ButtonLink>
@@ -97,8 +97,8 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Skills by evidence"
-            title="Not a keyword wall"
-            description="Each skill area is tied to project evidence so recruiters can scan quickly and engineers can inspect the details."
+            title="Skills in practice"
+            description="Explore the code, design decisions and results behind each skill."
           />
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {skillEvidence.map((item) => (
@@ -120,7 +120,7 @@ export default function HomePage() {
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
             <div>
-              <SectionHeading eyebrow="Current direction" title="Currently building and interested in" />
+              <SectionHeading eyebrow="Current direction" title="What I’m exploring" />
               <div className="mt-6 space-y-3">
                 {site.currently.map((item) => (
                   <div className="rounded-lg border border-zinc-200 bg-white/72 p-4 text-sm leading-6 text-zinc-700 dark:border-zinc-800 dark:bg-white/[0.04] dark:text-zinc-300" key={item}>
@@ -130,7 +130,7 @@ export default function HomePage() {
               </div>
             </div>
             <div>
-              <SectionHeading eyebrow="Timeline" title="Recent work arc" />
+              <SectionHeading eyebrow="Timeline" title="Experience" />
               <div className="mt-6">
                 <Timeline />
               </div>

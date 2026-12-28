@@ -1,8 +1,23 @@
 const items = [
   {
-    period: "Now",
-    title: "Backend-heavy product systems",
-    detail: "Building graph-backed workflows, API layers, and data-rich full-stack interfaces.",
+    period: "May–Dec 2026",
+    title: "Undergraduate Engineer · UC Berkeley ITS / PATH",
+    detail: "Shipped the truck parking platform for New Mexico DOT as part of a $1.94M federally funded freight digital twin.",
+  },
+  {
+    period: "Sep–Dec 2026",
+    title: "Undergraduate Research Apprentice · Berkeley SSPI",
+    detail: "Proposed five indicators for the Sustainable and Shared-Prosperity Policy Index and audited World Bank data for cross-country coverage and source reliability.",
+  },
+  {
+    period: "Mar–May 2026",
+    title: "Technology Manager Intern · Youphoria",
+    detail: "Coordinated web and mobile teams and proposed onboarding changes associated with a 10–15% increase in completion rates.",
+  },
+  {
+    period: "Feb–May 2026",
+    title: "Full-Stack Engineer · Behn Meyer AgriCare",
+    detail: "Designed seven REST endpoints for a retailer loyalty platform and worked with a team of four to six engineers to deploy services on AWS.",
   },
   {
     period: "2025",

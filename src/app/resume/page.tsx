@@ -15,8 +15,8 @@ export default function ResumePage() {
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <SectionHeading
           eyebrow="Resume"
-          title="Backend-focused full-stack engineer"
-          description="A quick recruiter summary is included here, with the full resume embedded below for review and download."
+          title="Chris Shen"
+          description="UC Berkeley · B.A. in Applied Mathematics & Computer Science · Expected May 2028 · GPA 3.784/4.00"
         />
         <ButtonLink href={site.resumePath} external variant="primary">
           Download PDF
@@ -25,9 +25,9 @@ export default function ResumePage() {
 
       <div className="mt-8 grid gap-5 md:grid-cols-3">
         {[
-          "Backend architecture with FastAPI, GraphQL, PostgreSQL, Supabase, and Neo4j.",
-          "Full-stack product experience across Django, React, Next.js, Tailwind CSS, and deployment.",
-          "ML/data and research automation with Python, pandas, scikit-learn, regex, and technical communication.",
+          "Built a serverless AWS pipeline that refreshes New Mexico truck parking data every minute.",
+          "Raised Qwen’s accuracy from 35.5% to 63.9% across 840 science and general knowledge questions.",
+          "Built an encrypted Go client that detects tampering and supports access revocation across a sharing chain.",
         ].map((item) => (
           <div className="rounded-lg border border-zinc-200 bg-white/72 p-5 text-sm leading-6 text-zinc-700 dark:border-zinc-800 dark:bg-white/[0.04] dark:text-zinc-300" key={item}>
             {item}

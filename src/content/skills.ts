@@ -1,5 +1,23 @@
 export const skillEvidence = [
   {
+    skill: "Cloud infrastructure",
+    evidence: "Freight digital twin",
+    detail: "Minute-by-minute ingestion with Lambda, EventBridge, S3, CloudFront and Cognito.",
+    href: "/projects/freight-digital-twin",
+  },
+  {
+    skill: "Model evaluation",
+    evidence: "Qwen fine-tuning",
+    detail: "Compared full fine-tuning and LoRA on 19,403 examples across five dataset families.",
+    href: "/projects/qwen-evaluation",
+  },
+  {
+    skill: "Security",
+    evidence: "Secure file sharing",
+    detail: "Encrypted storage, multi-device sessions and transitive revocation in Go.",
+    href: "/projects/secure-file-sharing",
+  },
+  {
     skill: "AI product engineering",
     evidence: "PitchCoach",
     detail: "Live speech capture, webcam/audio signals, Node backend, Gemini/OpenAI integration points, and structured AI feedback.",
@@ -13,7 +31,7 @@ export const skillEvidence = [
   },
   {
     skill: "Internal tools and APIs",
-    evidence: "Behn Meyer Agricare",
+    evidence: "Behn Meyer AgriCare",
     detail: "PostgreSQL-backed workflow support with practical API design for operations.",
     href: "/projects/behn-meyer-agricare",
   },
@@ -46,7 +64,7 @@ export const skillEvidence = [
 export const skillGroups = [
   {
     label: "Languages",
-    items: ["Python", "Java", "C", "SQL", "TypeScript", "JavaScript"],
+    items: ["Python", "Java", "Go", "R", "C", "SQL", "TypeScript", "JavaScript"],
   },
   {
     label: "Frontend",
@@ -54,14 +72,18 @@ export const skillGroups = [
   },
   {
     label: "Backend",
-    items: ["FastAPI", "Django", "GraphQL", "REST APIs", "PostgreSQL", "Supabase", "Neo4j"],
+    items: ["FastAPI", "Node.js", "Django", "GraphQL", "REST APIs", "PostgreSQL", "Supabase", "Neo4j"],
   },
   {
     label: "ML/data",
-    items: ["pandas", "NumPy", "scikit-learn", "PyTorch", "Jupyter", "Fairness analysis"],
+    items: ["pandas", "NumPy", "scikit-learn", "PyTorch", "Jupyter", "Fairness analysis", "Time-series analysis", "LLM APIs"],
   },
   {
-    label: "Tools",
-    items: ["Git", "Unix", "Deployment", "Technical writing", "Research workflows"],
+    label: "Cloud",
+    items: ["AWS Lambda", "S3", "EventBridge", "CloudFront", "Cognito", "EC2", "RDS", "Vercel"],
+  },
+  {
+    label: "Tools and testing",
+    items: ["Git", "GitHub", "Linux", "pytest", "unittest", "JUnit", "Jest", "Codex", "Claude Code", "ChatGPT", "Technical writing", "Research workflows"],
   },
 ];

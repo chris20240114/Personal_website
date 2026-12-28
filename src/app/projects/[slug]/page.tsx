@@ -107,18 +107,15 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         <CaseStudyList title="Lessons learned" items={project.lessons} />
       </div>
 
+      {project.media.length > 0 && (
       <section className="mt-14">
-        <CaseStudyKicker>Screenshots / media</CaseStudyKicker>
-        <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink dark:text-zinc-50">Visual evidence placeholders</h2>
-        <p className="mt-3 max-w-2xl text-sm leading-6 text-zinc-600 dark:text-zinc-300">
-          Replace these panels with screenshots, demos, diagrams, or notebook exports as each artifact becomes ready for publishing.
-        </p>
+        <CaseStudyKicker>Project details</CaseStudyKicker>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {project.media.map((item) => (
             <div className="min-h-52 rounded-lg border border-zinc-200 bg-white/72 p-5 dark:border-zinc-800 dark:bg-white/[0.04]" key={item.title}>
               <div className="flex h-full flex-col justify-between">
                 <div>
-                  <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">Media</p>
+                  <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">Component</p>
                   <h3 className="mt-4 text-xl font-semibold text-ink dark:text-zinc-50">{item.title}</h3>
                   <p className="mt-3 text-sm leading-6 text-zinc-600 dark:text-zinc-300">{item.description}</p>
                 </div>
@@ -128,6 +125,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           ))}
         </div>
       </section>
+      )}
     </Container>
   );
 }

@@ -53,8 +53,14 @@ export function answerPortfolioQuestion(question: string): PortfolioAssistantRes
 }
 
 function buildIntro(question: string) {
-  if (includesAny(question, ["ai", "llm", "gemini", "openai", "coach", "pitchcoach"])) {
-    return `${site.name}'s strongest AI-product evidence is PitchCoach: it combines speech capture, webcam/audio signals, a Node backend, and LLM-ready feedback flows.`;
+  if (includesAny(question, ["security", "encrypted", "sharing", "cs 161"])) {
+    return "Chris built a Go file-sharing client with encrypted storage, tamper detection and transitive revocation.";
+  }
+  if (includesAny(question, ["aws", "parking", "freight", "path"])) {
+    return "At Berkeley PATH, Chris built a truck parking platform for New Mexico DOT covering more than 100 facilities.";
+  }
+  if (includesAny(question, ["qwen", "ai", "llm", "coach", "cs 189"])) {
+    return "Chris fine-tuned Qwen on 19,403 examples and built PitchCoach for real-time presentation feedback.";
   }
 
   if (includesAny(question, ["backend", "api", "database", "graphql", "fastapi", "postgres", "neo4j"])) {
@@ -66,7 +72,7 @@ function buildIntro(question: string) {
   }
 
   if (includesAny(question, ["recruiter", "internship", "swe", "hire", "first"])) {
-    return `For a recruiter, the fastest read is: PitchCoach for AI product engineering, PromptParty for backend architecture, and the SAS Marketplace for shipped full-stack work.`;
+    return `For a recruiter, the fastest read is: the New Mexico parking platform for cloud engineering, Qwen for ML evaluation and Secure File Sharing for security.`;
   }
 
   return `${site.name}'s portfolio is strongest where product thinking meets systems work: AI tools, backend architecture, data workflows, and deployed full-stack projects.`;
